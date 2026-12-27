@@ -84,3 +84,10 @@ footer p,footer>small{font-size:10px;color:var(--muted)}
 .brand{display:flex;align-items:center}
 .brand-logo{display:block;width:105px;height:76px;object-fit:contain}
 .footer-brand .brand-logo{width:125px;height:90px}
+
+
+/* Paws of Hope LA donation section */
+.donate-section{text-align:center;background:#f8f5ef}
+.donate-section h2{margin:24px 0}
+.donate-section>p{max-width:530px;margin:0 auto 30px;font-size:14px;line-height:1.9;color:var(--muted)}
+.donate-section>small{display:block;margin-top:20px;font-size:10px;color:var(--muted)}
