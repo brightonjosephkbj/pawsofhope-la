@@ -91,3 +91,36 @@ footer p,footer>small{font-size:10px;color:var(--muted)}
 .donate-section h2{margin:24px 0}
 .donate-section>p{max-width:530px;margin:0 auto 30px;font-size:14px;line-height:1.9;color:var(--muted)}
 .donate-section>small{display:block;margin-top:20px;font-size:10px;color:var(--muted)}
+
+
+/* About page */
+.about-hero{padding:75px 9%;display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}
+.about-hero-copy h1{max-width:620px}
+.about-hero-copy>p,.about-copy p,.about-vision-copy p{font-size:14px;line-height:1.95;color:var(--muted)}
+.about-hero-copy>p{max-width:470px;margin-bottom:28px}
+.about-hero-image{height:490px}
+.about-hero-image img,.about-vision-image img{width:100%;height:100%;object-fit:cover}
+.about-intro{display:grid;grid-template-columns:1fr 1fr;gap:10%;background:#eee9df}
+.about-copy .about-lead{font-family:'Playfair Display',serif;font-size:22px;line-height:1.55;color:var(--dark);margin-top:0}
+.about-vision{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center}
+.about-vision-image{height:430px}
+.about-vision-copy h2{margin:25px 0}
+.about-values{background:#eee9df}
+.about-values>h2{margin:25px 0 45px}
+.about-value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.about-value-grid article{border-top:1px solid #d5cec2;padding-top:20px}
+.about-value-grid article>span{font-size:11px;color:var(--orange)}
+.about-value-grid h3{font-size:23px;margin:12px 0}
+.about-value-grid p{font-size:13px;line-height:1.85;color:var(--muted)}
+.about-cta{text-align:center;padding:100px 7%}
+.about-cta h2{max-width:750px;margin:25px auto}
+.about-cta>p{font-size:14px;color:var(--muted);line-height:1.8}
+.about-cta .hero-actions{justify-content:center}
+@media(max-width:800px){
+ .about-hero{grid-template-columns:1fr;padding:55px 6%;gap:35px}
+ .about-hero-image{height:360px}
+ .about-intro,.about-vision{grid-template-columns:1fr;gap:25px}
+ .about-vision-image{height:330px}
+ .about-value-grid{grid-template-columns:1fr;gap:28px}
+ .about-cta{padding:75px 7%}
+}
