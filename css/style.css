@@ -124,3 +124,27 @@ footer p,footer>small{font-size:10px;color:var(--muted)}
  .about-value-grid{grid-template-columns:1fr;gap:28px}
  .about-cta{padding:75px 7%}
 }
+
+
+/* Meet the Dogs page */
+.dogs-hero{padding:105px 9% 95px;text-align:center;background:#eee9df}
+.dogs-hero h1{max-width:850px;margin:25px auto}
+.dogs-hero>p{max-width:570px;margin:0 auto 30px;color:var(--muted);font-size:14px;line-height:1.9}
+.dogs-gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:45px}
+.dogs-gallery-heading h2{margin-top:22px}
+.dogs-gallery-heading>p{font-size:13px;color:var(--muted)}
+.dogs-empty{max-width:760px;margin:0 auto;padding:65px 8%;text-align:center;border:1px solid var(--line);background:#fffdf9}
+.dogs-empty-icon{width:64px;height:64px;margin:0 auto 28px;border-radius:50%;display:grid;place-items:center;background:#eee9df;color:var(--orange);font-size:34px}
+.dogs-empty h2{margin:22px 0}
+.dogs-empty>p{max-width:510px;margin:0 auto 28px;color:var(--muted);font-size:14px;line-height:1.9}
+.dogs-note{max-width:760px;margin:22px auto 0;color:var(--muted);font-size:11px;line-height:1.8;text-align:center}
+.dogs-cta{text-align:center;padding:95px 7%;background:#eee9df}
+.dogs-cta h2{max-width:700px;margin:24px auto}
+.dogs-cta>p{font-size:14px;color:var(--muted);line-height:1.8;margin:0 auto 28px}
+@media(max-width:800px){
+ .dogs-hero{padding:75px 7%}
+ .dogs-gallery-heading{display:block}
+ .dogs-gallery-heading>p{margin-top:18px}
+ .dogs-empty{padding:50px 7%}
+ .dogs-cta{padding:75px 7%}
+}
